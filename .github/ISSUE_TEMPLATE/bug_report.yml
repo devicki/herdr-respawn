@@ -49,5 +49,5 @@ body:
     id: logs
     attributes:
       label: Logs
-      description: "Output of `herdr plugin log list --plugin devicki.respawn`, if relevant. Remove tokens, passwords and private paths."
+      description: "Only the lines that show the problem, from `herdr plugin log list --plugin devicki.respawn`. Issues are public: remove tokens, passwords, paths, hostnames, IPs, and workspace, tab and session names."
       render: shell

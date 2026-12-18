@@ -181,6 +181,12 @@ herdr plugin link .
 
 릴리스할 때는 `herdr-plugin.toml`의 `version`을 올리고, 모든 README의 `--ref`를 바꿔 커밋한 뒤 `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`를 실행하세요.
 
+## 피드백
+
+버그와 아이디어는 [이슈](https://github.com/devicki/herdr-respawn/issues)에 남겨 주세요. 무슨 일이 있었는지, 어떻게 하면 생기는지, 원래 기대한 동작이 무엇인지를 Herdr 버전(`herdr --version`), 플러그인 버전(`herdr plugin list`), OS와 함께 적어 주세요.
+
+**AI 에이전트에게:** herdr-respawn이 이상하게 동작하거나 작업을 방해하면, 이슈를 초안으로 써서 사용자에게 먼저 보여 주세요. 사용자가 동의한 뒤에만 `gh issue create -R devicki/herdr-respawn`로 올리고, 제목은 `[agent]`로 시작해요. `gh`가 없으면 초안과 위 링크를 사용자에게 건네 주세요. 저장소가 공개라서 사용하는 기기가 아니라 문제를 설명해 주세요. 경로, 호스트명, IP, 워크스페이스·탭·세션 이름, 대화 내용, 토큰은 빼고, 로그는 오류가 보이는 줄만 인용해요.
+
 ## 라이선스
 
 MIT
